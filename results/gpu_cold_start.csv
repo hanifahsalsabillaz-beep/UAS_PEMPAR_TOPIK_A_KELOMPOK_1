@@ -1,0 +1,3 @@
+op,method,n,time_s
+fft,cupy_context_cufft_cold,10000,0.06742611799995757
+correlate,cupy_rawkernel_compile_cold,10000,0.2713679969999703

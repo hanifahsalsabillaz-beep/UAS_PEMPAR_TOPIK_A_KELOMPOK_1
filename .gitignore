@@ -1,0 +1,16 @@
+# Lingkungan virtual & cache Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Data biner besar (dibangkitkan ulang deterministik dari seed 2026)
+Data/verified/
+data/verified/
+
+# Folder tangkapan layar lokal & arsip zip
+tangkapan layar/
+bukti ss/
+*.zip

@@ -1,0 +1,12 @@
+{
+  "platform": "Google Colab",
+  "os": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "python": "3.13.18",
+  "gpu_name": "Tesla T4",
+  "vram_gb": 14.56,
+  "compute_capability": "75",
+  "cuda_runtime_version": "13.0",
+  "cuda_driver_version": "13.0",
+  "cupy_version": "14.0.1",
+  "numpy_version": "2.4.6"
+}

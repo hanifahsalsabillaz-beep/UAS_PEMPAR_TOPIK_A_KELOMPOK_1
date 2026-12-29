@@ -1,0 +1,2 @@
+op,method,n,workers,time_s
+correlate,numba_jit_compile_cold,10000,1,1.9576506999728736
